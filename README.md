@@ -1,6 +1,6 @@
 ### Héctor Tajahuerce Alcalá
 
-Double Degree in **Sociology & Political Science / Public Administration** at Universitat de València (2023–2028), currently on an Erasmus exchange at **Université Libre de Bruxelles (ULB)**.
+Double Degree in **Sociology & Political Science / Public Administration** at Universitat de València (2023–2028), currently at **Université Libre de Bruxelles (ULB)**.
 
 My work focuses on **electoral systems, European politics, security studies, and quantitative/qualitative research methods**.
 
