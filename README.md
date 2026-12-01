@@ -10,6 +10,7 @@ My work focuses on **electoral systems, European politics, security studies, pub
 
 | Project | Description | Live |
 | :--- | :--- | :--- |
+| **[uv-simulator](https://github.com/hector-tajahuerce/uv-simulator)** | 1:1 3D stylized walkthrough simulator of Universitat de València's Campus dels Tarongers (Three.js + OpenStreetMap), with avatar customizer, cycling, Fun mode, Metrovalencia tram & teleport map. | [Open 3D campus](https://hector-tajahuerce.github.io/uv-simulator/) |
 | **[simulador-29n](https://github.com/hector-tajahuerce/simulador-29n)** | Interactive simulator for Spain's 29-N 2026 general election (vote transfers, withdrawals, coalitions, D'Hondt / Sainte-Laguë across 52 provinces). | [Open app](https://hector-tajahuerce.github.io/simulador-29n/) |
 | **[reforma-electoral-espana](https://github.com/hector-tajahuerce/reforma-electoral-espana)** | Compares 6 electoral systems on real 29-N 2026 votes (single district, 19 CC. AA., 400 seats, Sainte-Laguë, FPTP) with Gallagher & Laakso-Taagepera indices. | [Open app](https://hector-tajahuerce.github.io/reforma-electoral-espana/) |
 | **[espana-vaciada](https://github.com/hector-tajahuerce/espana-vaciada)** | Demographic evolution and population density of Spain's 52 provinces (1996–2021) using official INE Padrón data. | [Open app](https://hector-tajahuerce.github.io/espana-vaciada/) |
