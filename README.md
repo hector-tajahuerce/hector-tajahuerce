@@ -10,6 +10,7 @@ My work focuses on **electoral systems, European politics, security studies, pub
 
 | Project | Description | Live |
 | :--- | :--- | :--- |
+| **[escrutinio-espana](https://github.com/hector-tajahuerce/escrutinio-espana)** | Algorithmic electoral forecasting engine (36,500+ Spanish census sections · Structural + MRP + GBDT Ensemble with strict temporal backtesting) and interactive 5-module political analytics workstation. | [Open app](https://hector-tajahuerce.github.io/escrutinio-espana/) |
 | **[simulador-29n](https://github.com/hector-tajahuerce/simulador-29n)** | Interactive simulator for Spain's 29-N 2026 general election (vote transfers, withdrawals, coalitions, D'Hondt / Sainte-Laguë across 52 provinces). | [Open app](https://hector-tajahuerce.github.io/simulador-29n/) |
 | **[pruebaRstudio](https://github.com/hector-tajahuerce/pruebaRstudio)** | Quarto gallery of 88 data visualizations in R covering defense (SIPRI), elections, global development, economics, climate, and society. | [Open gallery](https://hector-tajahuerce.github.io/pruebaRstudio/) |
 | **[portfolio](https://github.com/hector-tajahuerce/portfolio)** | Academic CV, research papers, and publications built with Quarto. | [Open portfolio](https://hector-tajahuerce.github.io/portfolio/) |
