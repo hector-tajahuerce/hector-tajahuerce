@@ -2,7 +2,6 @@
 
 Brussels (`ULB`) · Valencia (`UV`) · Bilingual French / Spanish, English
 
-Building reproducible data pipelines, out-of-sample validated models, and interactive decision tools for public policy, defense, and elections.
 
 ---
 
